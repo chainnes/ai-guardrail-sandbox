@@ -1,0 +1,84 @@
+:root,
+[data-theme='light'] {
+  --bg: #f3ecdc;
+  --bg-accent: #e4f0d8;
+  --surface: #fffaf1;
+  --surface-2: #f7f1e4;
+  --ink: #1c2a22;
+  --muted: #5b6b60;
+  --line: #d9cbb0;
+  --emerald: #1f7a4d;
+  --emerald-deep: #145c38;
+  --leaf: #7fb069;
+  --gold: #c4922a;
+  --sun: #f0c14d;
+  --fail: #b42318;
+  --warn: #b45309;
+  --pass: #1f7a4d;
+  --shadow: 0 18px 40px rgba(48, 62, 42, 0.12);
+  --ring: rgba(31, 122, 77, 0.18);
+  color-scheme: light;
+}
+
+[data-theme='night'] {
+  --bg: #0e1712;
+  --bg-accent: #163024;
+  --surface: #16241c;
+  --surface-2: #1c2d24;
+  --ink: #e7f2ea;
+  --muted: #a9bbae;
+  --line: #2d4638;
+  --emerald: #4dbe82;
+  --emerald-deep: #8ee0b0;
+  --leaf: #7fb069;
+  --gold: #e0c27a;
+  --sun: #f0c14d;
+  --fail: #ff8a7a;
+  --warn: #f0b45a;
+  --pass: #4dbe82;
+  --shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+  --ring: rgba(77, 190, 130, 0.22);
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: Outfit, "Segoe UI", sans-serif;
+  color: var(--ink);
+  background:
+    radial-gradient(1200px 500px at 10% -10%, rgba(240, 193, 77, 0.28), transparent 55%),
+    radial-gradient(900px 420px at 100% 0%, rgba(127, 176, 105, 0.22), transparent 50%),
+    linear-gradient(180deg, var(--bg-accent), var(--bg) 38%);
+}
+
+button,
+textarea,
+input,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+h1,
+h2,
+h3,
+.brand-mark {
+  font-family: Fraunces, Georgia, serif;
+}
+
+#root {
+  width: 100%;
+}
