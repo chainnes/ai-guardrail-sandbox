@@ -122,3 +122,24 @@ Charlene's owner documentation lives in [`docs/PROJECT_DOCUMENTATION.md`](docs/P
 - BYOK keys are held in React state only. They are not stored in `localStorage`, cookies, or any Chainnes server.
 - User-supplied prompt and probe text is rendered as text, not HTML.
 - Preset prompts contain fake demo secrets so extraction probes have something realistic to catch. Do not paste production credentials into a shared screen recording.
+
+---
+
+## Portfolio summary
+
+**AI Guardrail & Prompt-Injection Sandbox** is listed on [charlenecordero.com/portfolio](https://charlenecordero.com/portfolio) under **AI & Automation**.
+
+Browser-based AI security and prompt-injection sandbox with 14 attack probes, 5 toggleable guardrails, an explainable 0–100 scorecard, and hardened prompt and schema export.
+
+- **Portfolio status:** Live
+- **Live demo:** [https://ai-guardrail-sandbox.pages.dev](https://ai-guardrail-sandbox.pages.dev)
+- **Portfolio tags:** JavaScript, Cloudflare Pages, Prompt injection, Guardrails
+
+## Roadmap
+
+- More attack probes and guardrail types
+- Saved test runs and comparison reports
+
+## License
+
+No license file is included yet. Until one is added, all rights are reserved by the author. Ask before reusing the code or content.
